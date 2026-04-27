@@ -1,9 +1,0 @@
-## Kom igång och installera
-
-```bash
-# klona projetet
-git clone https://github.com/KevinCJohansson/ML-CaliforniaHousing.git
-# öppna projektet Insurance Cost.Rproj
-
-# installera beroenden
-python -m pip install -r requirements.txt
