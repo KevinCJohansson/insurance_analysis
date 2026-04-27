@@ -1,0 +1,31 @@
+{
+    "id": "7C56CE71",
+    "path": "~/Insurance Cost/report/report.qmd",
+    "project_path": "report/report.qmd",
+    "type": "quarto_markdown",
+    "hash": "2061104090",
+    "contents": "",
+    "dirty": false,
+    "created": 1777246419417.0,
+    "source_on_save": false,
+    "relative_order": 2,
+    "properties": {
+        "source_window_id": "",
+        "Source": "Source",
+        "cursorPosition": "229,25",
+        "scrollLine": "227",
+        "rmdVisualMode": "false",
+        "rmdVisualWrapConfigured": "true",
+        "docOutlineVisible": "1",
+        "rmdVisualCollapsedChunks": "",
+        "rmdVisualModeLocation": "12352:9044"
+    },
+    "folds": "",
+    "lastKnownWriteTime": 1777247055,
+    "encoding": "UTF-8",
+    "collab_server": "",
+    "source_window": "",
+    "last_content_update": 1777247055303,
+    "read_only": false,
+    "read_only_alternatives": []
+}
